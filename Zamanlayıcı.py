@@ -7,7 +7,7 @@ for x in reversed(range(1,extra_time)):
     minutes = (x // 60) % 60
     hours = (x // 3600) % 24
 
-    print(f"{hours:02}:{minutes:02}:{seconds:02}")
+    print(f"{hours:02}:{minutes:02}:{seconds:02}" , end="\r")
 
     time.sleep(1)
 
