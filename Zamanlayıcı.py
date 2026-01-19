@@ -1,4 +1,5 @@
 import time
+import winsound
 
 my_time = int(input("Enter the time in seconds:"))
 total_time = my_time
@@ -20,3 +21,4 @@ for x in range(my_time,0,-1):
 print("\n" + "—" * 30)
 print("TIME IS UP! WAKE UP!")
 print("—" * 30)
+winsound.Beep(500, 1000)  # Beep sound at 500 Hz for 1 second
